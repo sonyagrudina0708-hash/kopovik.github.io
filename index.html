@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Северный ветер | Загородный отель</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Северный ветер" class="logo-img">
+        </a>
+        <nav class="nav">
+            <a href="index.html" class="active">Главная</a>
+            <a href="about.html">Об отеле</a>
+            <a href="virtual.html">3D-тур</a>
+            <a href="reviews.html">Отзывы</a>
+            <a href="booking.html">Контакты</a>
+        </nav>
+        <div class="header-right">
+            <a href="tel:+78125551122" class="header-phone">+7 (812) 555-11-22</a>
+            <a href="booking.html" class="btn-book">Забронировать</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <span class="hero-badge">Сезон 2026 открыт</span>
+            <h1 class="hero-title">Отдых на берегу лесного озера</h1>
+            <p class="hero-desc">Загородный отель «Северный ветер» — это 25 номеров среди сосен, ресторан северной кухни и атмосфера полного покоя в часе от Петербурга.</p>
+            <div class="hero-features">
+                <div class="hero-feat"><span>25</span>номеров</div>
+                <div class="hero-feat"><span>3</span>гектара леса</div>
+                <div class="hero-feat"><span>5</span>звёзд</div>
+            </div>
+        </div>
+        <div class="hero-form">
+            <h3>Проверить наличие</h3>
+            <form>
+                <input type="text" placeholder="Дата заезда" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+                <input type="text" placeholder="Дата выезда" onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+                <select>
+                    <option>Гостей: 1</option>
+                    <option>Гостей: 2</option>
+                    <option>Гостей: 3</option>
+                    <option>Гостей: 4</option>
+                </select>
+                <button type="submit">Проверить</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="features">
+    <div class="features-grid">
+        <div class="feature-card" style="background-image: url('img/1.png');">
+            <div class="feature-card-text">
+                <h3>Озеро</h3>
+                <p>Собственный пляж, лодочная станция, рыбалка</p>
+            </div>
+        </div>
+        <div class="feature-card" style="background-image: url('img/2.png');">
+            <div class="feature-card-text">
+                <h3>Спа</h3>
+                <p>Финская сауна, хаммам, массажный кабинет</p>
+            </div>
+        </div>
+        <div class="feature-card" style="background-image: url('img/3.png');">
+            <div class="feature-card-text">
+                <h3>Ресторан</h3>
+                <p>Северная кухня, завтраки включены</p>
+            </div>
+        </div>
+        <div class="feature-card" style="background-image: url('img/4.png');">
+            <div class="feature-card-text">
+                <h3>Каминный зал</h3>
+                <p>Библиотека, настольные игры, живой огонь</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="about-preview">
+        <div class="about-preview-text">
+            <h2>Почему выбирают нас</h2>
+            <p>Мы создали место, где можно забыть о городе и насладиться тишиной. Никаких шумных вечеринок — только природа, комфорт и качественный сервис.</p>
+            <a href="about.html" class="btn-more">Подробнее об отеле →</a>
+        </div>
+        <div class="about-preview-stats">
+            <div class="stat-item">
+                <span class="stat-number">5000+</span>
+                <span class="stat-label">гостей в год</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">4.9</span>
+                <span class="stat-label">рейтинг на Яндексе</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">2019</span>
+                <span class="stat-label">год основания</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Северный ветер</h4>
+                <p>Загородный отель на берегу озера. Тишина, природа, комфорт.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Страницы</h4>
+                <a href="index.html">Главная</a>
+                <a href="about.html">Об отеле</a>
+                <a href="virtual.html">3D-тур</a>
+                <a href="reviews.html">Отзывы</a>
+                <a href="booking.html">Контакты</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>Ленобласть, Приозерский р-н</p>
+                <p>+7 (812) 555-11-22</p>
+                <p>hello@sever-veter.ru</p>
+            </div>
+        </div>
+        <div class="footer-line">
+            <p>© 2026 Северный ветер</p>
+        </div>
+    </footer>
+</body>
+</html>
